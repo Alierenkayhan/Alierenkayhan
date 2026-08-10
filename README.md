@@ -169,11 +169,11 @@ Redis, Microservices, N-Tier Architecture, Onion Architecture,CQRS, Mediator, EL
  <h3>My Lastest Blog From Blogger</h3>
  
 <!-- BLOG-POST-LIST:START -->
+- [Metacognition](https://alierenkayhanbouncet.blogspot.com/2026/08/metacognition.html)
+- [Game-Based Learning](https://alierenkayhanbouncet.blogspot.com/2026/08/game-based-learning.html)
+- [Embodied Learning Design](https://alierenkayhanbouncet.blogspot.com/2026/08/embodied-learning-design.html)
 - [Activity Theory](https://alierenkayhanbouncet.blogspot.com/2026/07/activity-theory.html)
 - [Discovery Learning](https://alierenkayhanbouncet.blogspot.com/2026/07/discovery-learning.html)
-- [Vygotsky and Sociocultural Theory](https://alierenkayhanbouncet.blogspot.com/2026/07/vygotsky-and-sociocultural-theory.html)
-- [Situated Learning](https://alierenkayhanbouncet.blogspot.com/2026/07/situated-learning.html)
-- [Piagetian Constructivism](https://alierenkayhanbouncet.blogspot.com/2026/07/piagetian-constructivism.html)
 <!-- BLOG-POST-LIST:END -->
 
  <h3>My Lastest Blog From Medium</h3>
